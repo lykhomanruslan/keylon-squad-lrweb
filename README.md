@@ -1,21 +1,8 @@
-<p align="center">
-  <img src="storage/cache/img/global/bar_logo.png" alt="KEYLON SQUAD" width="300">
-</p>
-
 <h1 align="center">KEYLON SQUAD · LRWeb</h1>
 <p align="center"><strong>Counter-Strike community portal powered by Levels Ranks Web</strong></p>
 <p align="center">Server browser · Player rankings · Profiles · Community moderation</p>
 
-<table>
-  <tr>
-    <td><img src="app/modules/module_block_main_banner_slider/assets/img/4.jpg" alt="Discord community banner"></td>
-    <td><img src="app/modules/module_block_main_banner_slider/assets/img/2.jpg" alt="Premium privileges banner"></td>
-  </tr>
-  <tr>
-    <td><img src="app/modules/module_block_main_banner_slider/assets/img/3.jpg" alt="Community rules banner"></td>
-    <td><img src="app/modules/module_block_main_banner_slider/assets/img/1.jpg" alt="Account balance banner"></td>
-  </tr>
-</table>
+![KEYLON SQUAD LRWeb homepage with player rankings and server status](docs/homepage.png)
 
 This edition of the KEYLON SQUAD website brings the community's Counter-Strike servers, player stats, and moderation tools into one portal. It pairs the LRWeb engine with the original Rich theme and KEYLON SQUAD artwork.
 
