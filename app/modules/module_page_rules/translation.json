@@ -1,0 +1,50 @@
+{
+    "_Rules": {
+        "RU": "Правила проекта",
+        "UA": "Правила проекту",
+        "EN": "Project Rules",
+        "DE": "Projektregeln"
+    },
+    "_InfoRules": {
+        "RU": "Найдите ответы на свои вопросы",
+        "UA": "Знайдіть відповіді на свої запитання",
+        "EN": "Find answers to your questions",
+        "DE": "Finden Sie Antworten auf Ihre Fragen"
+    },
+    "_Glava1Rules": {
+        "RU": "Общие правила",
+        "UA": "Загальні правила",
+        "EN": "General rules",
+        "DE": "Allgemeine Regeln"
+    },
+    "_Glava2Rules": {
+        "RU": "Общение",
+        "UA": "Спілкування",
+        "EN": "Communication",
+        "DE": "Kommunikation"
+    },
+    "_Glava3Rules": {
+        "RU": "На серверах запрещено",
+        "UA": "На серверах заборонено",
+        "EN": "Not allowed on servers",
+        "DE": "Auf Servern nicht erlaubt"
+    },
+	"_Glava4Rules": {
+        "RU": "Правила для администрации",
+        "UA": "Правила для адміністрації",
+        "EN": "Rules for administration",
+        "DE": "Regeln für die Verwaltung"
+    },
+    "_СhangedRules": {
+        "RU": "Изменено",
+        "UA": "Змінено",
+        "EN": "Modified",
+        "DE": "Geändert"
+    },
+    "_ReadRules": {
+        "RU": "Прочитано",
+        "UA": "Прочитано",
+        "EN": "Read",
+        "DE": "Lesen Sie"
+    }
+}

@@ -1,0 +1,2 @@
+This Agreement is not final. The resource has the right to make changes to the text of this Agreement at its discretion at any time and without prior notice to the User. The current (current) version of the Agreement is always available on the website.
+User agrees and acknowledges that amendments to the Offer Agreement result in changes to the Agreement between the Resource and User. Such changes come into effect from the moment the relevant provisions in the Offer Agreement are amended.

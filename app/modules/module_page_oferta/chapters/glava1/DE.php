@@ -1,0 +1,12 @@
+Der folgende Text ist eine Vereinbarung zwischen der nichtkommerziellen Beschränkung von KEYLON.SQUAD CS:GO unter <a style="color:var(--span-color)" href="https://keylon-sq.net" >keylon-sq .net</a> (im Folgenden als „Ressource“ bezeichnet) und einer Person, die auf der Ressource als Benutzer registriert ist (im Folgenden als „Benutzer“ bezeichnet).
+Der Vertrag ist öffentlich im Sinne von Art. 633 und Kunst. 641 des Bürgerlichen Gesetzbuches der Ukraine und entspricht einer „mündlichen Vereinbarung“ und hat die entsprechende Rechtskraft.
+Gemäß Art. Gemäß Art. 642 des Bürgerlichen Gesetzbuches der Ukraine ist die vollständige und bedingungslose Annahme der Bedingungen des öffentlichen Auftrags die Tatsache, dass der Benutzer eine Spende an die Ressource leistet.
+Durch die Nutzung der Ressource stimmt der Benutzer dieser Lizenzvereinbarung zu und verpflichtet sich außerdem, die Regeln für die Nutzung der Ressource einzuhalten.
+Alle Gelder, die der Benutzer zugunsten der Ressource erhält, sind eine freiwillige Spende und nicht erstattungsfähig.
+Die Ressource ist nicht verantwortlich für Probleme beim Geldtransfer im Zusammenhang mit anderen Websites, Zahlungssystemen sowie für Probleme, die aus und/oder durch das Verschulden des Benutzers oder Dritter entstehen.
+Alle auf der Ressource verfügbaren Dienste sind eine Belohnung für die kostenlose Unterstützung der Ressource.
+Alle Dienste sind an eine eindeutige Benutzerkennung (SteamID in jeglicher Form) des Benutzers gebunden und unterliegen keiner weiteren Übertragung.
+Im Falle der Schließung des Ressourcen-/Spielservers oder der Übertragung an einen anderen Eigentümer werden alle verfügbaren Dienste gekündigt.
+Im Falle eines Verstoßes des Benutzers gegen die geltenden Regeln behält sich die Ressource das Recht vor, die Erbringung von Dienstleistungen für den Benutzer zu verweigern.
+Die Ressource kann die Aufrechterhaltung aktiver Dienste im Falle höherer Gewalt nicht garantieren.
+Streitigkeiten und Ansprüche zwischen dem Benutzer und anderen Teilnehmern der Ressource (einschließlich der Ressource selbst) werden von der Ressource gelöst, wenn die umstrittene Angelegenheit in ihren Zuständigkeitsbereich fällt. Wenn eine Lösung innerhalb der Ressource nicht möglich ist, unterliegt der Streit einer Lösung auf die in den Gesetzen der Ukraine vorgeschriebene Weise.

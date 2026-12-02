@@ -1,0 +1,81 @@
+{
+	"_Total_players": {
+		"EN": "Total Players",
+		"BR": "Total de Players",
+		"RU": "Всего игроков",
+		"UA": "Всього гравців",
+		"LT": "Iš viso žaidėjų",
+		"CH": "玩家总数"
+	},
+	"_Players_24_hours": {
+		"EN": "In 24 hours",
+		"BR": "Players nas últimas 24 horas",
+		"RU": "За 24 часа",
+		"UA": "За 24 години",
+		"LT": "Žaidėjai per 24 valandas",
+		"CH": "24小时内玩家数"
+	},
+	"_Count_admins": {
+		"EN": "Total Admins",
+		"BR": "Total de Admins",
+		"RU": "Всего админов.",
+		"UA": "Всього адмінів.",
+		"LT": "Iš viso administratorių.",
+		"CH": "管理员总数",
+		"CRO": "Ukupno Admina",
+		"RS": "Ukupno Admina",
+		"BA": "Ukupno Admina"
+	},
+	"_Count_bans": {
+		"EN": "Total Bans",
+		"BR": "Total de Bans",
+		"RU": "Всего банов",
+		"UA": "Всього банів",
+		"LT": "Viso blokavimų",
+		"CH": "封禁总数",
+		"CRO": "Ukupno Banova",
+		"RS": "Ukupno Banova",
+		"BA": "Ukupno Banova"
+	},
+	"_Count_comms": {
+		"EN": "Total Comms",
+		"BR": "Total de Comms",
+		"RU": "Всего мутов/гагов",
+		"UA": "Всього мутів/гагов",
+		"LT": "Viso tildymų (GAG/MUTE)",
+		"CH": "语音封禁总数",
+		"CRO": "Ukupno Mutova",
+		"RS": "Ukupno Mutova",
+		"BA": "Ukupno Mutova"
+	},
+	"_Playersss": {
+		"EN": "Players",
+		"RU": "Игроков",
+		"UA": "Гравців",
+		"DE": "Spieler"
+	},
+	"_Heads": {
+		"EN": "Heads",
+		"RU": "Хэдов",
+		"UA": "Хедів",
+		"DE": "Köpfe"
+	},
+	"_Adminss": {
+		"EN": "Admins",
+		"RU": "Админов",
+		"UA": "Адмінів",
+		"DE": "Admins"
+	},
+	"_Banss": {
+		"EN": "Bans",
+		"RU": "Банов",
+		"UA": "Банів",
+		"DE": "Bans"
+	},
+	"_Commss": {
+		"EN": "Comms",
+		"RU": "Мутов",
+		"UA": "Мутів",
+		"DE": "Comms"
+	}
+}

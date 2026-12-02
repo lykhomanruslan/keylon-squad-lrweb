@@ -1,0 +1,30 @@
+{
+	"_CountOnlineNow":{
+        "EN" : "Now playing",
+        "RU" : "Сейчас играет" 
+    },
+    "_Loading":{
+        "EN" : "Loading",
+        "RU" : "Загружается",
+        "DE" : "Wird geladen",
+        "UA" : "Завантажується" 
+    },
+    "_CurrentOnline":{
+        "EN" : "Current online",
+        "RU" : "Текущий онлайн",
+        "DE" : "Aktuell online",
+        "UA" : "Поточний онлайн" 
+    },
+    "_CurrentMapPlay":{
+        "EN" : "A map is being played now",
+        "RU" : "Сейчас играется карта",
+        "DE" : "Jetzt wird eine Map gespielt",
+        "UA" : "Зараз грає картка" 
+    },
+    "_CurrentPlayers":{
+        "EN" : "Players",
+        "RU" : "Игроки",
+        "DE" : "Spieler",
+        "UA" : "Гравці" 
+    }
+}

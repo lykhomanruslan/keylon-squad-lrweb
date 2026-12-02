@@ -1,0 +1,37 @@
+{
+    "_Bans_Admin": {
+        "EN": "Administrator",
+        "RU": "Администратор",
+		"UA": "Адміністратор"
+    },
+    "_Banned_User": {
+        "EN": "Banned user",
+        "RU": "Забаненный",
+		"UA": "Забанений"
+    },
+    "_Bans_Date": {
+        "EN": "Bans date",
+        "RU": "Дата бана",
+		"UA": "Дата бану"
+    },
+    "_Bans_Reason": {
+        "EN": "Bans reason",
+        "RU": "Причина бана",
+        "UA": "Причина бану"
+    },
+    "_Bans_GameBlock": {
+        "EN": "Game blocks",
+        "RU": "Игровые блокировки",
+        "UA": "Ігрові блокування"
+    },
+    "_Comms_GameBlock": {
+        "EN": "Communications block",
+        "RU": "Блокировки общения",
+		"UA": "Блокування спілкування"
+    },
+    "_Bans_Term": {
+        "EN": "Bans term",
+        "RU": "Срок бана",
+		"UA": "Термін бану"
+    }
+}

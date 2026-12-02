@@ -1,0 +1,22 @@
+{
+	"title":"LR WEB | Online users",
+	"info":"Current online on the site",
+	"author":"SLAME & Flames",
+	"page":"online",
+	"version":"0.1",
+	"required":
+	{
+		"core":"0.2",
+		"php":"5.4"
+	},
+	"setting":
+	{
+		"status":1,
+		"type":1,
+		"available_types":"1",
+		"interface_adjacent":"afternavbar",
+		"data":1,
+		"cache_enable":0,
+		"data_always":0
+	}
+}

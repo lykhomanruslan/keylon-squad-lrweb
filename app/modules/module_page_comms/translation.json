@@ -1,0 +1,57 @@
+{
+    "_Comms_Admin": {
+        "EN": "Administrator",
+        "RU": "Администратор",
+		"UA": "Адміністратор"
+    },
+    "_Muted_User": {
+        "EN": "Muted user",
+        "RU": "Замученный",
+		"UA": "Замучений"
+    },
+    "_Comms_Date": {
+        "EN": "Mute date",
+        "RU": "Дата мута",
+		"UA": "Дата муту"
+    },
+    "_Comms_Reason": {
+        "EN": "Mute reason",
+        "RU": "Причина мута",	
+		"UA": "Причина муту"
+    },
+    "_Comms_GameBlock": {
+        "EN": "Communications block",
+        "RU": "Блокировки общения",
+		"UA": "Блокування спілкування"
+    },
+    "_Bans_GameBlock": {
+        "EN": "Game blocks",
+        "RU": "Игровые блокировки",
+		"UA": "Ігрові блокування"
+    },
+    "_Comms_Term": {
+        "EN": "Mute term",
+        "RU": "Срок мута",
+		"UA": "Термін муту"
+    },
+    "_Comms_Type": {
+        "EN": "Mute type",
+        "RU": "Тип мута",
+		"UA": "Тип муту"
+    },
+    "_Type_Mic": {
+        "EN": "Microphone",
+        "RU": "Микрофон",
+		"UA": "Мікрофон"
+    },
+    "_Type_Chat": {
+        "EN": "Chat",
+        "RU": "Чат",
+		"UA": "Чат"
+    },
+    "_Type_Chat_Mic": {
+        "EN": "Microphone + Chat",
+        "RU": "Микрофон + Чат",
+		"UA": "Мікрофон + Чат"
+    }
+}

@@ -1,0 +1,2 @@
+Be sure to check all the information you are given!
+If someone is trying to deceive or mislead you - immediately report it to the project management by creating a "Ticket" in the "Support" section of our Discord channel.

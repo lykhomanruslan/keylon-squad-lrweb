@@ -1,0 +1,2 @@
+Der Betreiber verarbeitet die personenbezogenen Daten des Nutzers nur, wenn der Nutzer sie selbst über die speziellen Formulare auf der Website https://keylon-sq.net ausfüllt und/oder einreicht. Durch das Ausfüllen der entsprechenden Formulare und/oder die Übermittlung seiner persönlichen Daten an den Betreiber erklärt der Nutzer sein Einverständnis mit dieser Politik.
+Der Betreiber verarbeitet anonymisierte Daten über den Nutzer, wenn dies in den Browsereinstellungen des Nutzers erlaubt ist (Cookie-Speicherung und die Verwendung der JavaScript-Technologie sind aktiviert).

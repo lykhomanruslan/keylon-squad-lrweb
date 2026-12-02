@@ -1,0 +1,13 @@
+Automated processing of personal data means processing of personal data by means of computer equipment;
+Blocking of personal data means temporary termination of personal data processing (except for cases when processing is necessary to clarify personal data);
+Website means a set of graphic and informational materials, as well as computer programs and databases, ensuring their availability on the Internet at the network address https://keylon-sq.net;
+Information system of personal data - a set of personal data contained in databases of personal data, and information technologies and technical means, providing their processing;
+Personal data depersonalization - actions, as a result of which it is impossible to determine without the use of additional information what personal data belongs to a particular User or other subject of personal data;
+Processing of personal data - any action (operation) or a set of actions (operations), performed with or without the use of automation with personal data, including collection, recording, systematization, accumulation, storage, clarification (updating, modification), extraction, use, transfer (distribution, provision, access), anonymization, blocking, removal, destruction of personal data;
+Operator - state body, municipal authority, legal or natural person, independently or together with other persons organizing and (or) carrying out processing of personal data, as well as defining the purpose of processing personal data, the composition of personal data to be processed, actions (operations) performed with personal data;
+Personal data - any information relating directly or indirectly to a particular or definable User of the https://keylon-sq.net website;
+User - any visitor to the website https://keylon-sq.net;
+Provision of personal data - any action aimed at disclosure of personal data to a certain person or a certain circle of persons;
+Dissemination of personal data - any actions aimed at disclosure of personal data to an indefinite range of persons (transfer of personal data) or to familiarize an unlimited range of persons with personal data, including disclosure of personal data in the media, placement in information and telecommunications networks or providing access to personal data in any other way;
+Trans-border transfer of personal data - transfer of personal data to a foreign country to a foreign authority, a foreign individual or a foreign legal entity;
+Destruction of personal data - any actions, as a result of which personal data is destroyed irretrievably with impossibility of further restoration of personal data content in information system of personal data and (or) destruction of material carriers of personal data.

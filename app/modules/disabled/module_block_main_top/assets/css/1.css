@@ -1,0 +1,228 @@
+.p10 {
+    padding: 10px;
+}
+
+.top_title {
+    display: flex;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: 800;
+    padding: 5px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    color: var(--custom-text-color);
+}
+
+.top_block {
+    cursor: pointer;
+    display: flex;
+    padding: 10px;
+    background-color: var(--grey-color);
+    border-radius: 12px;
+    position: relative;
+    transition: .3s;
+}
+
+.top_wraparea {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+    width: 100%;
+}
+
+.top_block_info {
+    display: flex;
+    flex-direction: column;
+    margin-left: 47px;
+    background-color: var(--card-color);
+    border-radius: 6px;
+    padding: 5px 7px;
+    width: 100%;
+    gap: 5px;
+    overflow: hidden;
+}
+
+.top_place_number {
+    display: flex;
+    position: absolute;
+    left: 5px;
+    top: 16px;
+    width: 50px;
+    height: 50px;
+    font-size: 40px;
+    font-weight: 800;
+    align-items: center;
+    justify-content: center;
+    color: var(--custom-text-color);
+    opacity: .5;
+    transition: .3s;
+}
+
+.place_img_top1 {
+    opacity: 1 !important;
+    position: absolute;
+    left: 9px !important;
+    top: 22px !important;
+    background-image: url(/app/modules/module_block_main_top/assets/img/1.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 40px !important;
+    height: 37px !important;
+    font-size: 0 !important;
+    transform: scale(1);
+}
+
+.place_img_top2 {
+    opacity: 1 !important;
+    position: absolute;
+    left: 9px !important;
+    top: 22px !important;
+    background-image: url(/app/modules/module_block_main_top/assets/img/2.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 40px !important;
+    height: 37px !important;
+    font-size: 0 !important;
+}
+
+.place_img_top3 {
+    opacity: 1 !important;
+    position: absolute;
+    left: 9px !important;
+    top: 22px !important;
+    background-image: url(/app/modules/module_block_main_top/assets/img/3.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 40px !important;
+    height: 37px !important;
+    font-size: 0 !important;
+}
+
+.top_block_info_addon {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top_players_avatar {
+    width: 20px !important;
+    height: 20px !important;
+    border-radius: 3px;
+}
+
+.border_top1 {
+    outline: 1px solid var(--top-one-color);
+}
+
+.border_top2 {
+    outline: 1px solid var(--top-two-color);
+}
+
+.border_top3 {
+    outline: 1px solid var(--top-three-color);
+}
+
+.top_nick_nowrap {
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+    max-width: 90px;
+    overflow: hidden;
+}
+
+.nick {
+    color: var(--custom-text-color);
+    transition: .3s;
+}
+
+.nick_top1 {
+    color: var(--top-one-color) !important;
+}
+
+.nick_top2 {
+    color: var(--top-two-color) !important;
+}
+
+.nick_top3 {
+    color: var(--top-three-color) !important;
+}
+
+.top_player_value {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--custom-text-color);
+    transition: .3s;
+}
+
+.top_players_rank {
+    height: 20px;
+    width: auto;
+}
+
+.top_block:hover .top_place_number {
+    color: var(--span-color);
+    transition: .3s;
+    opacity: 1;
+}
+
+.top_block:hover .top_player_value {
+    color: var(--default-text-color);
+    transition: .3s;
+}
+
+.top_block:hover .nick {
+    color: var(--span-color);
+    transition: .3s;
+}
+
+.top_block:hover .place_img_top1,
+.top_block:hover .place_img_top2,
+.top_block:hover .place_img_top3 {
+    transform: scale(0.9);
+    transition: .3s;
+}
+
+.top_block:hover {
+    filter: brightness(110%);
+    -webkit-filter: brightness(110%);
+    transition: .3s;
+}
+
+@media (min-width:1031px) and (max-width:1200px) {
+    .top_player_value {
+        font-size: 8px;
+        font-weight: 500;
+        color: var(--custom-text-color);
+        transition: .3s;
+    }
+
+    .top_players_rank {
+        height: 17px;
+        width: auto;
+    }
+
+    .top_nick_nowrap {
+        font-size: 12px;
+        font-weight: 600;
+        white-space: nowrap;
+        /* max-width: 90px; */
+    }
+}
+
+@media (max-width:1030px) {
+    .top_wraparea {
+        display: grid;
+        grid-template-columns: auto;
+        gap: 10px;
+        width: 100%;
+        max-height: 260px;
+        overflow: hidden;
+        overflow-y: scroll;
+        padding-right: 10px;
+    }
+}

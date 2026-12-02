@@ -1,0 +1,5 @@
+Security of personal data processed by the Operator is ensured by implementing legal, organizational and technical measures required to meet in full the requirements of applicable legislation in the field of protection of personal data.
+The operator ensures safety of personal data and takes all possible measures that exclude access to personal data by unauthorized persons.
+The User's personal data will never, under any circumstances, be transferred to third parties, except in cases related to the execution of the current legislation.
+In case of any inaccuracies in the personal data, the User can update them themselves by sending a notice to the Operator by creating a "Ticket" in the "Support" section of our Discord channel marked "Updating of personal data".
+The period of processing of personal data is unlimited. The user may withdraw their consent to the processing of personal data at any time by sending a notice to the Operator by creating a "Ticket" in the "Support" section of our Discord Channel marked "Withdrawal of consent to the processing of personal data".

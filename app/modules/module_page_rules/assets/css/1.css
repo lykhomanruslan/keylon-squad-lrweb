@@ -1,0 +1,111 @@
+.oferta_all_info {
+	display: flex;
+	flex-direction: column;
+	padding: 0 20px 20px;
+}
+
+.danger_info {
+	text-align: center;padding: 14px;
+	margin: 0 0 20px 0;
+	border-radius: 8px;
+	background: var(--bottom-line-table);
+	font-size: 12px;
+	color: var(--custom-text-color);
+	-webkit-touch-callout: none;
+	-webkit-user-select: none;
+	-khtml-user-select: none;
+	-moz-user-select: none;
+	-ms-user-select: none;
+	user-select: none;
+	letter-spacing: 0.5px;
+}
+
+.oferta_block {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+}
+
+.oferta_number {
+    display: flex;
+    position: absolute;font-size: 11px;
+    padding: 9px;
+    text-align: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 6px;
+    background-color: var(--bottom-line-table);
+    color: var(--span-color);
+    font-weight: 700;
+    margin-right: 20px;
+    justify-content: center;
+    align-items: center;
+	-webkit-touch-callout: none;
+	-webkit-user-select: none;
+	-khtml-user-select: none;
+	-moz-user-select: none;
+	-ms-user-select: none;
+	user-select: none;
+}
+
+.oferta_content {
+    background: var(--bottom-line-table);
+    margin: 0 0 15px 53px;
+    padding: 12px;
+    border-radius: 8px;
+    color: var(--custom-text-color);
+    font-size: 12px;
+	transition: .5s;
+	letter-spacing: .5px;
+	-webkit-touch-callout: none;
+	-webkit-user-select: none;
+	-khtml-user-select: none;
+	-moz-user-select: none;
+	-ms-user-select: none;
+	user-select: none;
+    width: 100%;
+}
+
+.oferta_content:hover {
+    color: var(--default-text-color);
+    box-shadow: 0px 2px 5px 0 rgb(0 0 0 / 14%);
+    transform: translateY(-2px);
+    transition: .5s;
+}
+
+.oferta_razdel {
+    margin-bottom: 18px;
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: .5px;
+    color: var(--span-color);
+}
+
+.oferta_redaction {
+    display: flex;
+    position: absolute;
+    right: 22px;
+    bottom: 18px;
+    font-weight: 700;text-align: right;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+    color: var(--custom-text-color);
+}
+
+.oferta_views {
+    display: flex;
+    position: absolute;
+    left: 22px;
+    bottom: 18px;
+    font-weight: 700;text-align: right;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+    color: var(--custom-text-color);
+}
+
+.footer_oferta {
+    margin: 19px;
+}

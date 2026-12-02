@@ -1,0 +1,2 @@
+Before transborder transfer of personal data, the operator shall make sure that the foreign country, to the territory of which the transfer of personal data is intended, provides reliable protection of personal data subjects' rights.
+Transborder transfer of personal data to foreign countries that do not meet the above requirements may be performed only if the personal data subject consents in writing to the transborder transfer of his/her personal data and/or execution of an agreement to which the personal data subject is a party.

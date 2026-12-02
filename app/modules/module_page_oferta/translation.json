@@ -1,0 +1,38 @@
+{
+    "_Oferta": {
+        "RU": "Оферта проекта",
+        "UA": "Оферта проекту",
+        "EN": "Project Offer",
+        "DE": "Projektangebot"
+    },
+    "_InfoOferta": {
+        "RU": "Публичная оферта является официальным договором и распространяется независимо от должности. Договор считается заключенным с момента пожертвования денежных средств на сайте клиентом.",
+        "UA": "Публічна оферта є офіційним договором і поширюється незалежно від посади. Договір вважається укладеним з моменту пожертвування грошових коштів на сайті клієнтом.",
+        "EN": "The public offer is a formal contract and is distributed regardless of the position. The contract is considered to be concluded from the moment the client donates money on the site.",
+        "DE": "Das öffentliche Angebot ist ein förmlicher Vertrag und gilt unabhängig von der Position. Der Vertrag gilt ab dem Zeitpunkt als abgeschlossen, an dem der Kunde auf der Website Geld spendet."
+    },
+    "_Glava1Oferta": {
+        "RU": "ОБЩИЕ ПОЛОЖЕНИЯ",
+        "UA": "ЗАГАЛЬНІ ПОЛОЖЕННЯ",
+        "EN": "GENERAL PROVISIONS",
+        "DE": "ALLGEMEINE BESTIMMUNGEN"
+    },
+    "_Glava2Oferta": {
+        "RU": "ПЕРСОНАЛЬНЫЕ ДАННЫЕ. ОБЩИЕ ПОЛОЖЕНИЯ",
+        "UA": "ПЕРСОНАЛЬНІ ДАНІ. ЗАГАЛЬНІ ПОЛОЖЕННЯ",
+        "EN": "PERSONAL DATA. GENERAL PROVISIONS",
+        "DE": "PERSÖNLICHE DATEN. ALLGEMEINE BESTIMMUNGEN"
+    },
+    "_Glava3Oferta": {
+        "RU": "ПОРЯДОК ВНЕСЕНИЯ ИЗМЕНЕНИЙ",
+        "UA": "ПОРЯДОК ВНЕСЕННЯ ЗМІН",
+        "EN": "MODIFICATION PROCEDURE",
+        "DE": "ÄNDERUNGSVERFAHREN"
+    },
+    "_СhangedOferta": {
+        "RU": "Изменено",
+        "UA": "Змінено",
+        "EN": "Modified",
+        "DE": "Geändert"
+    }
+}

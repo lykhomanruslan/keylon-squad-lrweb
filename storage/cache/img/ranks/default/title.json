@@ -1,0 +1,513 @@
+{
+  "_": {
+    "EN" : "No rank",
+    "RU" : "Нет ранга",
+    "UA" : "Нема рангу",
+    "LT" : "Nėra rango",
+	"CH" : "无段位"
+  },
+  "0": {
+    "EN" : "No rank",
+    "RU" : "Нет ранга",
+    "UA" : "Нема рангу",
+    "LT" : "Nėra rango",
+	"CH" : "无段位"
+  },
+  "00": {
+    "EN" : "No rank",
+    "RU" : "Нет ранга",
+    "UA" : "Нема рангу",
+    "LT" : "Nėra rango",
+	"CH" : "无段位"
+  },
+  "1": {
+    "EN" : "Level 1",
+    "RU" : "Уровень 1",
+    "UA" : "Рівень 1",
+    "LT" :	"Silver 1",
+	"CH" : "白银 ー I"
+  },
+  "2": {
+    "EN" : "Level 2",
+    "RU" : "Уровень 2",
+    "UA" : "Рівень 2",
+    "LT" :	"Silver 2",
+	"CH" : "白银 ー II"
+  },
+  "3": {
+    "EN" : "Level 3",
+    "RU" : "Уровень 3",
+    "UA" : "Рівень 3",
+    "LT" :	"Silver 3",
+	"CH" : "白银 ー III"
+  },
+  "4": {
+    "EN" : "Level 4",
+    "RU" : "Уровень 4",
+    "UA" : "Рівень 4",
+    "LT" :	"Silver 4",
+	"CH" : "白银 ー IV"
+  },
+  "5": {
+    "EN" : "Level 5",
+    "RU" : "Уровень 5",
+    "UA" : "Рівень 5",
+    "LT" : "Silver Elite",
+	"CH" : "白银 ー 精英"
+  },
+  "6": {
+    "EN" : "Level 6",
+    "RU" : "Уровень 6",
+    "UA" : "Рівень 6",
+    "LT" : "Silver Elite Master",
+	"CH" : "白银 ー 大师级精英"
+  },
+  "7": {
+    "EN" : "Level 7",
+    "RU" : "Уровень 7",
+    "UA" : "Рівень 7",
+    "LT" : "Gold Nova ",
+	"CH" : "黄金新星 ー I"
+  },
+  "8": {
+    "EN" : "Level 8",
+    "RU" : "Уровень 8",
+    "UA" : "Рівень 8",
+    "LT" : "Gold Nova 2",
+	"CH" : "黄金新星 ー II"
+  },
+  "9": {
+    "EN" : "Level 9",
+    "RU" : "Уровень 9",
+    "UA" : "Рівень 9",
+    "LT" : "Gold Nova 3",
+	"CH" : "黄金新星 ー III"
+  },
+  "10": {
+    "EN" : "Level 10",
+    "RU" : "Уровень 10",
+    "UA" : "Рівень 10",
+    "LT" : "Gold Nova Master",
+	"CH" : "黄金新星 ー 大师级"
+  },
+  "11": {
+    "EN" : "Level 11",
+    "RU" : "Уровень 11",
+    "UA" : "Рівень 11",
+    "LT" : "Master Guardian ",
+	"CH" : "大师级守护者 ー I"
+  },
+  "12": {
+    "EN" : "Level 12",
+    "RU" : "Уровень 12",
+    "UA" : "Рівень 12",
+    "LT" : "Master Guardian 2",
+	"CH" : "大师级守护者 ー II"
+  },
+  "13": {
+    "EN" : "Level 13",
+    "RU" : "Уровень 13",
+    "UA" : "Рівень 13",
+    "LT" : "Master Guardian Elite",
+	"CH" : "大师级守护者 ー 精英"
+  },
+  "14": {
+    "EN" : "Level 14",
+    "RU" : "Уровень 14",
+    "UA" : "Рівень 14",
+    "LT" : "Distinguished Master Guardian",
+	"CH" : "大师级守护者 ー 卓越"
+  },
+  "15": {
+    "EN" : "Level 15",
+    "RU" : "Уровень 15",
+    "UA" : "Рівень 15",
+    "LT" : "Legendary Eagle",
+	"CH" : "传奇之鹰"
+  },
+  "16": {
+    "EN" : "Level 16",
+    "RU" : "Уровень 16",
+    "UA" : "Рівень 16",
+    "LT" : "Legendary Eagle Master",
+	"CH" : "传奇之鹰 ー 大师级"
+  },
+  "17": {
+    "EN" : "Level 17",
+    "RU" : "Уровень 17",
+    "UA" : "Рівень 17",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "18": {
+    "EN" : "Level 18",
+    "RU" : "Уровень 18",
+    "UA" : "Рівень 18",
+    "LT" : "The Global Elite",
+	"CH" : "全球精英"
+  },
+  "19": {
+    "EN" : "Level 19",
+    "RU" : "Уровень 19",
+    "UA" : "Рівень 19",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "20": {
+    "EN" : "Level 20",
+    "RU" : "Уровень 20",
+    "UA" : "Рівень 20",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "21": {
+    "EN" : "Level 21",
+    "RU" : "Уровень 21",
+    "UA" : "Рівень 21",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "22": {
+    "EN" : "Level 22",
+    "RU" : "Уровень 22",
+    "UA" : "Рівень 22",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "23": {
+    "EN" : "Level 23",
+    "RU" : "Уровень 23",
+    "UA" : "Рівень 23",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "24": {
+    "EN" : "Level 24",
+    "RU" : "Уровень 24",
+    "UA" : "Рівень 24",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "25": {
+    "EN" : "Level 25",
+    "RU" : "Уровень 25",
+    "UA" : "Рівень 25",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "26": {
+    "EN" : "Level 26",
+    "RU" : "Уровень 26",
+    "UA" : "Рівень 26",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "27": {
+    "EN" : "Level 27",
+    "RU" : "Уровень 27",
+    "UA" : "Рівень 27",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "28": {
+    "EN" : "Level 28",
+    "RU" : "Уровень 28",
+    "UA" : "Рівень 28",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "29": {
+    "EN" : "Level 29",
+    "RU" : "Уровень 29",
+    "UA" : "Рівень 29",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "30": {
+    "EN" : "Level 30",
+    "RU" : "Уровень 30",
+    "UA" : "Рівень 30",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "31": {
+    "EN" : "Level 31",
+    "RU" : "Уровень 31",
+    "UA" : "Рівень 31",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "32": {
+    "EN" : "Level 32",
+    "RU" : "Уровень 32",
+    "UA" : "Рівень 32",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "33": {
+    "EN" : "Level 33",
+    "RU" : "Уровень 33",
+    "UA" : "Рівень 33",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "34": {
+    "EN" : "Level 34",
+    "RU" : "Уровень 34",
+    "UA" : "Рівень 34",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "35": {
+    "EN" : "Level 35",
+    "RU" : "Уровень 35",
+    "UA" : "Рівень 35",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "36": {
+    "EN" : "Level 36",
+    "RU" : "Уровень 36",
+    "UA" : "Рівень 36",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "37": {
+    "EN" : "Level 37",
+    "RU" : "Уровень 37",
+    "UA" : "Рівень 37",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "38": {
+    "EN" : "Level 38",
+    "RU" : "Уровень 38",
+    "UA" : "Рівень 38",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "39": {
+    "EN" : "Level 39",
+    "RU" : "Уровень 39",
+    "UA" : "Рівень 39",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "40": {
+    "EN" : "Level 40",
+    "RU" : "Уровень 40",
+    "UA" : "Рівень 40",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "41": {
+    "EN" : "Level 41",
+    "RU" : "Уровень 41",
+    "UA" : "Рівень 41",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "42": {
+    "EN" : "Level 42",
+    "RU" : "Уровень 42",
+    "UA" : "Рівень 42",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "43": {
+    "EN" : "Level 43",
+    "RU" : "Уровень 43",
+    "UA" : "Рівень 43",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "44": {
+    "EN" : "Level 44",
+    "RU" : "Уровень 44",
+    "UA" : "Рівень 44",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "45": {
+    "EN" : "Level 45",
+    "RU" : "Уровень 45",
+    "UA" : "Рівень 45",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "46": {
+    "EN" : "Level 46",
+    "RU" : "Уровень 46",
+    "UA" : "Рівень 46",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "47": {
+    "EN" : "Level 47",
+    "RU" : "Уровень 47",
+    "UA" : "Рівень 47",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "48": {
+    "EN" : "Level 48",
+    "RU" : "Уровень 48",
+    "UA" : "Рівень 48",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "49": {
+    "EN" : "Level 49",
+    "RU" : "Уровень 49",
+    "UA" : "Рівень 49",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "50": {
+    "EN" : "Level 50",
+    "RU" : "Уровень 50",
+    "UA" : "Рівень 50",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "51": {
+    "EN" : "Level 51",
+    "RU" : "Уровень 51",
+    "UA" : "Рівень 51",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "52": {
+    "EN" : "Level 52",
+    "RU" : "Уровень 52",
+    "UA" : "Рівень 52",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "53": {
+    "EN" : "Level 53",
+    "RU" : "Уровень 53",
+    "UA" : "Рівень 53",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "54": {
+    "EN" : "Level 54",
+    "RU" : "Уровень 54",
+    "UA" : "Рівень 54",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "55": {
+    "EN" : "Level 55",
+    "RU" : "Уровень 55",
+    "UA" : "Рівень 55",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "56": {
+    "EN" : "Level 56",
+    "RU" : "Уровень 56",
+    "UA" : "Рівень 56",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "57": {
+    "EN" : "Level 57",
+    "RU" : "Уровень 57",
+    "UA" : "Рівень 57",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "58": {
+    "EN" : "Level 58",
+    "RU" : "Уровень 58",
+    "UA" : "Рівень 58",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "59": {
+    "EN" : "Level 59",
+    "RU" : "Уровень 59",
+    "UA" : "Рівень 59",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "60": {
+    "EN" : "Level 60",
+    "RU" : "Уровень 60",
+    "UA" : "Рівень 60",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "61": {
+    "EN" : "Level 61",
+    "RU" : "Уровень 61",
+    "UA" : "Рівень 61",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "62": {
+    "EN" : "Level 62",
+    "RU" : "Уровень 62",
+    "UA" : "Рівень 62",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "63": {
+    "EN" : "Level 63",
+    "RU" : "Уровень 63",
+    "UA" : "Рівень 63",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "64": {
+    "EN" : "Level 64",
+    "RU" : "Уровень 64",
+    "UA" : "Рівень 64",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "65": {
+    "EN" : "Level 65",
+    "RU" : "Уровень 65",
+    "UA" : "Рівень 65",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "66": {
+    "EN" : "Level 66",
+    "RU" : "Уровень 66",
+    "UA" : "Рівень 66",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "67": {
+    "EN" : "Level 67",
+    "RU" : "Уровень 67",
+    "UA" : "Рівень 67",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "68": {
+    "EN" : "Level 68",
+    "RU" : "Уровень 68",
+    "UA" : "Рівень 68",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "69": {
+    "EN" : "Level 69",
+    "RU" : "Уровень 69",
+    "UA" : "Рівень 69",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  },
+  "70": {
+    "EN" : "Level 70",
+    "RU" : "Уровень 70",
+    "UA" : "Рівень 70",
+    "LT" : "Supreme Master First Class",
+	"CH" : "无上之首席大师"
+  }
+}

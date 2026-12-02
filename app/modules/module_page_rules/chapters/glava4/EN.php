@@ -1,0 +1,6 @@
+Having the status of Administrator, you agree to these rules and undertake to adhere to them and not violate
+The duration of player bans is for reference only and can be changed at the discretion of the Administrator. Before issuing a muta / gaga, the Administrator is obliged to warn the player that he violates the rules of the server. Warning can be issued in voice chat or by sending a private message to the player
+Administrator rights can only be used by players over the age of 14
+The administrator is required to have a microphone
+Each Administrator can be reprimanded for a specific offense. After the third reprimand, all privileges are removed
+Administrators are prohibited from:<p><a style="color: var(--custom-text-color)" <br/> - Deviate from the main rules of the project<br/> - Ignore obvious violations of players<br/> - Ignore players due to personal dislike<br/> - Issue punishment player without evidence<br/> - Threaten players to issue an unreasonable ban for their own benefit<br/> - Transfer/sell your account to third parties<br/> - Use admin commands if not necessary<br/> - Impersonate for the Project Owner</span></p></a>

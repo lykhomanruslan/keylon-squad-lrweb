@@ -1,0 +1,8 @@
+/storage/cache/sessions/*
+!/storage/cache/sessions/translator.php
+/storage/cache/img/avatars/
+/app/logs/
+/app_logs_*.txt
+*.sql
+.env
+/app/modules/**/temp/*.php

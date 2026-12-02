@@ -1,0 +1,2 @@
+Überprüfen Sie unbedingt alle Informationen, die Sie erhalten!
+Wenn jemand versucht, Sie zu täuschen oder in die Irre zu führen, melden Sie dies sofort der Projektleitung, indem Sie ein "Ticket" im Bereich "Support" unseres Discord-Kanals erstellen.

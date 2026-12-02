@@ -1,0 +1,4 @@
+By registering on this Resource, the User officially agrees to the storage and processing by the Resource of his personal data, both transmitted during the registration process and placed in the process of further use of the Resource.
+The resource guarantees the confidentiality of the User's personal data in accordance with the law of Ukraine "On the protection of personal data".
+If desired, the user can stop the storage and processing of all his personal data by writing a written application to delete the profile.
+If the User has been inactive for more than 3 calendar months, or has received a block of any type of block on the Resource and/or on the platform <a style="color:var(--span-color)" href="https://store.steampowered .com/">Steam</a>, The Resource reserves the right to permanently delete all User data (Personal statistics, active services, personal account, etc.).

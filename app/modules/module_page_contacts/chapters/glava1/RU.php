@@ -1,0 +1,2 @@
+Discord: <a style="color:var(--span-color)" href="https://discord.gg/AUx7pzcka6">discord.keylon-sq.net</a>
+Email: <a style="color:var(--span-color)" href="keylon.squad@gmail.com">keylon.squad@gmail.com</a>

@@ -1,0 +1,2 @@
+The resource sets as its most important goal and condition for the implementation of its activities the observance of the rights and freedoms of a person and a citizen in the processing of his personal data, including the protection of the rights to privacy, personal and family secrets.
+This Resource policy regarding the processing of personal data (hereinafter referred to as the “Policy”) applies to all information that the Resource can receive about visitors <a style="color:var(--span-color)" href="https://keylon -sq.net">website</a>

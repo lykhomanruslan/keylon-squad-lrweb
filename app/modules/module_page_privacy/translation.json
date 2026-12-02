@@ -1,0 +1,68 @@
+{
+    "_privacy": {
+        "RU": "Политика конфиденциальности",
+        "UA": "Політика конфіденційності",
+        "EN": "Privacy Policy",
+        "DE": "Datenschutzbestimmungen"
+    },
+    "_Infoprivacy": {
+        "RU": "Настоящая политика обработки персональных данных составлена в соответствии с требованиями Закона Украины «О защите персональных данных» и определяет порядок обработки персональных данных и меры по обеспечению безопасности персональных данных KEYLON.SQUAD CS:GO (далее – «Ресурс»).",
+        "UA": "Ця політика обробки персональних даних складена відповідно до вимог Закону України «Про захист персональних даних» та визначає порядок обробки персональних даних та заходи щодо забезпечення безпеки персональних даних KEYLON.SQUAD CS:GO (далі – «Ресурс»).",
+        "EN": "This personal data processing policy has been drawn up in accordance with the requirements of the Law of Ukraine «On the Protection of Personal Data» and determines the procedure for processing personal data and measures to ensure the security of personal data of KEYLON.SQUAD CS:GO (hereinafter referred to as the «Resource»).",
+        "DE": "Diese Richtlinie zur Verarbeitung personenbezogener Daten wurde in Übereinstimmung mit den Anforderungen des Gesetzes der Ukraine „Über den Schutz personenbezogener Daten“ erstellt und legt das Verfahren zur Verarbeitung personenbezogener Daten und Maßnahmen zur Gewährleistung der Sicherheit personenbezogener Daten von KEYLON.SQUAD CS fest: GO (im Folgenden als „Ressource“ bezeichnet)."
+    },
+    "_Glava1privacy": {
+        "RU": "ОБЩИЕ ПОЛОЖЕНИЯ",
+        "UA": "ЗАГАЛЬНІ ПОЛОЖЕННЯ",
+        "EN": "GENERAL PROVISIONS",
+        "DE": "ALLGEMEINE BESTIMMUNGEN"
+    },
+    "_Glava2privacy": {
+        "RU": "ОСНОВНЫЕ ПОНЯТИЯ, ИСПОЛЬЗУЕМЫЕ В ПОЛИТИКЕ",
+        "UA": "ОСНОВНІ ПОНЯТТЯ, ЩО ВИКОРИСТОВУЮТЬСЯ В ПОЛІТИЦІ",
+        "EN": "BASIC CONCEPTS USED IN POLITICS",
+        "DE": "DIE GRUNDBEGRIFFE DER POLITIK"
+    },
+    "_Glava3privacy": {
+        "RU": "ОПЕРАТОР МОЖЕТ ОБРАБАТЫВАТЬ СЛЕДУЮЩИЕ ПЕРСОНАЛЬНЫЕ ДАННЫЕ ПОЛЬЗОВАТЕЛЯ",
+        "UA": "ОПЕРАТОР МОЖЕ ОБРОБЛЯТИ ТАКІ ПЕРСОНАЛЬНІ ДАНІ КОРИСТУВАЧА",
+        "EN": "THE OPERATOR MAY PROCESS THE FOLLOWING PERSONAL DATA OF THE USER",
+        "DE": "KANN DER BETREIBER FOLGENDE PERSONENBEZOGENE DATEN VERARBEITEN"
+    },
+    "_Glava4privacy": {
+        "RU": "ЦЕЛИ ОБРАБОТКИ ПЕРСОНАЛЬНЫХ ДАННЫХ",
+        "UA": "ЦІЛІ ОБРОБКИ ПЕРСОНАЛЬНИХ ДАНИХ",
+        "EN": "PURPOSES OF PERSONAL DATA PROCESSING",
+        "DE": "ZWECKE DER VERARBEITUNG PERSONENBEZOGENER DATEN"
+    },
+    "_Glava5privacy": {
+        "RU": "ПРАВОВЫЕ ОСНОВАНИЯ ОБРАБОТКИ ПЕРСОНАЛЬНЫХ ДАННЫХ",
+        "UA": "ПРАВОВІ ПІДСТАВИ ОБРОБКИ ПЕРСОНАЛЬНИХ ДАНИХ",
+        "EN": "LEGAL BASIS FOR PROCESSING PERSONAL DATA",
+        "DE": "RECHTSGRUNDLAGE FÜR DIE VERARBEITUNG PERSONENBEZOGENER DATEN"
+    },
+    "_Glava6privacy": {
+        "RU": "ПОРЯДОК СБОРА, ХРАНЕНИЯ, ПЕРЕДАЧИ И ДРУГИХ ВИДОВ ОБРАБОТКИ ПЕРСОНАЛЬНЫХ ДАННЫХ",
+        "UA": "ПОРЯДОК ЗБИРАННЯ, ЗБЕРІГАННЯ, ПЕРЕДАЧІ ТА ІНШИХ ВИДІВ ОБРОБКИ ПЕРСОНАЛЬНИХ ДАНИХ",
+        "EN": "PROCEDURE FOR COLLECTING, STORING, TRANSFERRING AND OTHERWISE PROCESSING PERSONAL DATA",
+        "DE": "DAS VERFAHREN ZUR ERHEBUNG, SPEICHERUNG, ÜBERMITTLUNG UND SONSTIGEN VERARBEITUNG PERSONENBEZOGENER DATEN"
+    },
+    "_Glava7privacy": {
+        "RU": "ТРАНСГРАНИЧНАЯ ПЕРЕДАЧА ПЕРСОНАЛЬНЫХ ДАННЫХ",
+        "UA": "ТРАНСКОРДОННА ПЕРЕДАЧА ПЕРСОНАЛЬНИХ ДАНИХ",
+        "EN": "CROSS-BORDER TRANSFER OF PERSONAL DATA",
+        "DE": "GRENZÜBERSCHREITENDE ÜBERMITTLUNG VON PERSONENBEZOGENEN DATEN"
+    },
+    "_Glava8privacy": {
+        "RU": "ЗАКЛЮЧИТЕЛЬНЫЕ ПОЛОЖЕНИЯ",
+        "UA": "ПРИКІНЦЕВІ ПОЛОЖЕННЯ",
+        "EN": "FINAL CLAUSES",
+        "DE": "SCHLUSSBESTIMMUNGEN"
+    },
+    "_Сhangedprivacy": {
+        "RU": "Изменено",
+        "UA": "Змінено",
+        "EN": "Modified",
+        "DE": "Geändert"
+    }
+}

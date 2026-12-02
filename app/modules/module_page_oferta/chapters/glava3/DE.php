@@ -1,0 +1,2 @@
+Diese Vereinbarung ist nicht endgültig. Die Ressource hat das Recht, den Text dieser Vereinbarung nach eigenem Ermessen jederzeit und ohne vorherige Benachrichtigung des Benutzers zu ändern. Die aktuelle (aktuelle) Version der Vereinbarung ist immer auf der Website verfügbar.
+Der Nutzer ist damit einverstanden und erkennt an, dass Änderungen des Angebotsvertrags zu Änderungen des zwischen der Ressource und dem Nutzer bestehenden Vertrags führen. Diese Änderungen werden wirksam, sobald die entsprechenden Bestimmungen der Angebotsvereinbarung geändert werden.

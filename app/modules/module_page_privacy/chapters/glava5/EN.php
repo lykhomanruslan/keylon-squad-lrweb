@@ -1,0 +1,2 @@
+The Operator processes the User's personal data only in case the User fills them in and/or sends them by himself through the special forms located on the site https://keylon-sq.net. By filling out the relevant forms and/or sending his/her personal data to the Operator the User expresses his/her consent to this Policy.
+The Operator processes anonymized data about the User in case it is allowed in the settings of the User's browser (the saving of "cookie" files and the use of JavaScript technology are enabled).

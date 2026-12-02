@@ -1,0 +1,92 @@
+{
+    "_Group": {
+        "EN": "Group",
+        "RU": "Должность",
+		"UA": "Посада"
+    },
+    "_Bans": {
+        "EN": "Bans",
+        "RU": "Баны",
+		"UA": "Бани"
+    },
+    "_Mutes": {
+        "EN": "Mutes",
+        "RU": "Муты",
+		"UA": "Мути"
+    },
+    "_Warn": {
+        "EN": "Warnings",
+        "RU": "Выговоры",
+		"UA": "Догани"
+    },
+    "_Term": {
+        "EN": "Term",
+        "RU": "Срок",
+		"UA": "Термін"
+    },
+    "_Expires": {
+        "EN": "Expires",
+        "RU": "До",
+		"UA": "До"
+    },
+    "_Admins": {
+        "EN": "Total admins",
+        "RU": "Всего админов",
+		"UA": "Всього адмінів"
+    },
+    "_Forever": {
+        "EN": "Forever",
+        "RU": "Навсегда",
+		"UA": "Назавжди"
+    },
+    "_Expired": {
+        "EN": "Expired",
+        "RU": "Истёк",
+		"UA": "Закінчився"
+    },
+    "_Status": {
+        "EN": "Status",
+        "RU": "Статус",
+		"UA": "Статус"
+    },
+    "_Online": {
+        "EN": "Online",
+        "RU": "В сети",
+		"UA": "В мережі"
+    },
+    "_Offline": {
+        "EN": "Offline",
+        "RU": "Не в сети",
+		"UA": "Не в мережі"
+    },
+    "_Steamid": {
+        "EN": "SteamID",
+        "RU": "SteamID",
+		"UA": "SteamID"
+    },
+    "_Mortal": {
+        "EN": "Ordinary admin",
+        "RU": "Рядовой админ",
+		"UA": "Рядовий адмін"
+    },
+    "_VkOn": {
+        "EN": "Vk Profile",
+        "RU": "Профиль Vk",
+		"UA": "Профіль Vk"
+    },
+    "_VkOff": {
+        "EN": "Not listed",
+        "RU": "Не указано",
+		"UA": "Не вказано"
+    },
+    "_Bosses": {
+        "EN": "Bosses",
+        "RU": "Руководство",
+		"UA": "Керівництво"
+    },
+    "_DefaultAdmins": {
+        "EN": "Admins",
+        "RU": "Админы",
+		"UA": "Адміни"
+    }
+}

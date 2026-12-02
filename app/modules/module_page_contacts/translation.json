@@ -1,0 +1,38 @@
+{
+    "_contacts": {
+        "RU": "Поддержка проекта",
+        "UA": "Підтримка проекту",
+        "EN": "Project Support",
+        "DE": "Unterstützung von Projekten"
+    },
+    "_Infocontacts": {
+        "RU": "По всем возникшим вопросам обращайтесь по указанным ниже контактам.",
+        "UA": "З усіх виниклих питань звертайтеся за вказаними нижче контактами.",
+        "EN": "If you have any questions, please contact us at the contacts listed below.",
+        "DE": "Wenn Sie Fragen haben, wenden Sie sich bitte an die unten stehenden Kontakte."
+    },
+    "_Glava1contacts": {
+        "RU": "Контакты для связи",
+        "UA": "Контакти для зв'язку",
+        "EN": "Contacts for communication",
+        "DE": "Ansprechpartner für Kontakt"
+    },
+    "_Glava2contacts": {
+        "RU": "График работы",
+        "UA": "Графік роботи",
+        "EN": "Schedule of work",
+        "DE": "Fahrplan"
+    },
+    "_Glava3contacts": {
+        "RU": "Важно",
+        "UA": "Важливо",
+        "EN": "Important",
+        "DE": "Wichtig"
+    },
+    "_Сhangedcontacts": {
+        "RU": "Изменено",
+        "UA": "Змінено",
+        "EN": "Modified",
+        "DE": "Geändert"
+    }
+}

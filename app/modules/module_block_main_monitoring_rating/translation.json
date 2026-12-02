@@ -1,0 +1,86 @@
+{
+    "_CountOnlineNow": {
+        "EN": "Now playing",
+        "RU": "Сейчас играет",
+		"DE": "Läuft gerade",
+        "UA": "Зараз грає"
+    },
+    "_Loading": {
+        "EN": "Loading",
+        "RU": "Загружается",
+        "DE": "Wird geladen",
+        "UA": "Завантажується"
+    },
+    "_CurrentOnline": {
+        "EN": "Current online",
+        "RU": "Текущий онлайн",
+        "DE": "Aktuell online",
+        "UA": "Поточний онлайн"
+    },
+    "_CurrentMapPlay": {
+        "EN": "A map is being played now",
+        "RU": "Сейчас играется карта",
+        "DE": "Jetzt wird eine Map gespielt",
+        "UA": "Зараз грає карта"
+    },
+    "_CurrentPlayers": {
+        "EN": "Players",
+        "RU": "Игроки",
+        "DE": "Spieler",
+        "UA": "Гравці"
+    },
+    "_topPlace": {
+        "EN": "Place",
+        "RU": "Место",
+        "DE": "Ort",
+        "UA": "Місце"
+    },
+    "_topValue": {
+        "EN": "points",
+        "RU": "очков",
+        "DE": "points",
+        "UA": "points"
+    },
+    "_topTen": {
+        "EN": "Top 10",
+        "RU": "Топ 10",
+        "DE": "Top 10",
+        "UA": "Топ 10"
+    },
+    "_Rating_Three": {
+        "EN": "Rating of the best players",
+        "RU": "Рейтинг лучших игроков",
+		"DE": "Rangliste der besten Spieler",
+        "UA": "Рейтинг найкращих гравців"
+    },
+    "_Rating_Server": {
+        "EN": "Server",
+        "RU": "Сервер",
+		"DE": "Server",
+        "UA": "Сервер"
+    },
+    "_Rating_Monitoring": {
+        "EN": "Our server",
+        "RU": "Наш сервер",
+		"DE": "Unser Server",
+        "UA": "Наш сервер"
+    },
+    "_Monitoring_Players": {
+        "EN": "Players",
+        "RU": "Игроки",
+		"DE": "Spieler",
+        "UA": "Гравці"
+    },
+    "_Monitoring_Players_Two": {
+        "EN": "Players",
+        "RU": "Игроков",
+		"DE": "Spieler",
+        "UA": "Гравців"
+    },
+    "_Rating_Place": {
+        "EN": "place",
+        "RU": "место",
+		"DE": "Platz",
+        "UA": "місце"
+    }
+}

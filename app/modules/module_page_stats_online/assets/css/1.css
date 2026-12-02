@@ -1,0 +1,102 @@
+.servers_wrap {
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: row;
+    border-bottom: 1px solid var(--bottom-line-table);
+    padding-bottom: 4px;
+    margin-bottom: 10px;
+}
+.servers_wrap > .server_buttons_active {
+    color: var(--span-color);
+    background: var(--span-color-hover);
+}
+.servers_button {
+    padding: 12px 18px;
+    transition: .3s;
+    margin-right: 6px;
+    margin-bottom: 7px;
+    color: var(--custom-text-color);
+    font-weight: 700;
+    font-size: 11px;
+    letter-spacing: 1px;
+    border-radius: 6px;
+    background: var(--button-color);
+    cursor: pointer;
+}
+.servers_button:hover {
+    color: var(--span-color);
+    background: var(--span-color-hover);
+}
+.stats-server-block {
+    display: grid;
+    gap: 10px;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    margin-bottom: 10px;
+}
+.stats_bg {
+    background-color: var(--card-color);
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    position: relative;
+    justify-content: center;
+}
+.stats_bg .icon-stats-sever {
+    position: absolute;
+    font-size: 26px;
+    opacity: .3;
+    color: var(--span-color);
+    right: 15px;
+}
+.bignumber-slamedesign {
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--custom-text-color);
+    opacity: .3;
+    transition: .7s;
+    user-select: none;
+}
+.smalltext-slamedesigh {
+    text-transform: uppercase;
+    font-size: 10px;
+    font-weight: 600;
+    opacity: .3;
+    letter-spacing: 1px;
+    user-select: none;
+}
+.stats-server-nickname {
+    color: #fff;
+    font-weight: 700;
+    transition: .5s;
+}
+.stats-server-avatar {
+    min-width: 25px;
+    max-width: 25px;
+    min-height: 25px;
+    max-height: 25px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+.slame-top {
+    background-color: var(--card-color);
+    border-bottom: solid 3px var(--bg-color);
+}
+.table tbody tr {
+    border-bottom: solid 3px var(--bg-color);
+}
+#server1 {
+    color: #6080ff;
+}
+#server2 {
+    color: #eda132;
+}
+#server3 {
+    color: #ffffffcc;
+}
+#server4 {
+    color: #dc352f80;
+}

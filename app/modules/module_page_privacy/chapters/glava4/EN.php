@@ -1,0 +1,3 @@
+The purpose of processing of the User's personal data is to provide the User with access to the services, information and/or materials contained on the website; Purchase privileges.
+Also the Operator has the right to send the User notifications about new products and services, special offers and different events. The User can always refuse to receive informative messages by sending a notice to the Operator by creating a "Ticket" in the "Support" section of our Discord channel with the note "Refuse notifications about new products and services and special offers".
+User's anonymized data collected via Internet statistic services serves to collect information about Users' actions on the site, to improve the quality of the site and its content.

@@ -1,0 +1,120 @@
+.badge {
+    display: inline-block;
+    padding: 10px 15px;
+    color: var(--span-color);
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: 700;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: baseline;
+    background-color: var(--grey-color);
+    border-radius: 8px;
+}
+
+.badge a {
+    fill: #ffffff;
+    color: #ffffff;
+}
+
+.badgeBack {
+    display: inline-block;
+    padding: 0.35em 0.6em;
+    background: var(--fon);
+    border-radius: 10px;
+    font-size: 75%;
+    font-weight: 500;
+    transition: .5s;
+    margin-left: 5px;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: baseline;
+    transition: color .15s ease-in-out, background-color .15s ease-in-out, border-color .15s ease-in-out, box-shadow .15s ease-in-out;
+    fill: #ffffff;
+    color: #ffffff;
+    font-size: 12px;
+}
+
+.badgeN {
+    display: inline-block;
+    padding: 4px 5px;
+    background: var(--fon);
+    border-radius: 6px;
+    font-size: 75%;
+    font-weight: 500;
+    transition: .5s;
+    margin-left: 5px;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: baseline;
+    transition: color .15s ease-in-out, background-color .15s ease-in-out, border-color .15s ease-in-out, box-shadow .15s ease-in-out;
+    fill: #ffffff;
+    color: #ffffff42;
+    background: var(--fon);
+    font-size: 11px;
+}
+
+.badgetop {
+    display: flex;
+    padding: 15px 1px 15px 1px;
+    margin: 0 17px 0 0;
+    font-size: 17px !important;
+    font-weight: 900 !important;
+    text-transform: uppercase;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: baseline;
+    align-items: center;
+    justify-content: center;
+    color: var(--default-text-color);
+    border-radius: 6px;
+    background-color: #22253e;
+    transition: .7s;
+    cursor: pointer;
+}
+
+.selectbadge {
+    display: inline-block;
+    padding: 1px 1px;
+    font-size: 81%;
+    font-weight: 900;
+    text-transform: uppercase;
+    text-align: center;
+    white-space: nowrap;
+    border-radius: 6px;
+    vertical-align: baseline;
+    transition: color .15s ease-in-out, background-color .15s ease-in-out, border-color .15s ease-in-out, box-shadow .15s ease-in-out;
+    fill: #ffffff;
+    color: #ffffff;
+    background-color: var(--span-color);
+    box-shadow: 0 0 13px 0px rgb(255 96 68 / 28%);
+}
+
+.badgeslame {
+    display: inline-block;
+    font-size: 75%;
+    font-weight: bold;
+    transition: .5s;
+    margin-left: 5px;
+    text-align: center;
+    white-space: normal;
+    vertical-align: baseline;
+    color: var(--custom-text-color);
+    font-size: 14px;
+}
+
+.backadm {
+    display: inline-block;
+    padding: 5px 6px;
+    background: #1a1d36;
+    border-radius: 5px;
+    font-size: 75%;
+    font-weight: 900;
+    text-align: left;
+    white-space: nowrap;
+    vertical-align: baseline;
+    transition: color .15s ease-in-out, background-color .15s ease-in-out, border-color .15s ease-in-out, box-shadow .15s ease-in-out;
+    fill: #ffffff;
+    color: #ffffff;
+    font-size: 15px;
+}

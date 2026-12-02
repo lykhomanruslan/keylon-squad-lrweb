@@ -1,0 +1,20 @@
+{
+    "_topPlace": {
+        "EN": "Place",
+        "RU": "Место",
+        "DE": "Ort",
+        "UA": "Місце"
+    },
+    "_topValue": {
+        "EN": "points",
+        "RU": "очков",
+        "DE": "points",
+        "UA": "points"
+    },
+    "_topTen": {
+        "EN": "Top 10",
+        "RU": "Топ 10",
+        "DE": "Top 10",
+        "UA": "Топ 10"
+    }
+}

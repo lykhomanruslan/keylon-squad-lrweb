@@ -1,0 +1,6 @@
+Als Administrator stimmen Sie diesen Regeln zu und verpflichten sich, diese einzuhalten und nicht zu verletzen
+Die Dauer von Spielersperren dient nur als Referenz und kann nach Ermessen des Administrators geändert werden. Vor der Erteilung einer Muta/Gaga ist der Administrator verpflichtet, den Spieler zu warnen, dass er gegen die Regeln des Servers verstößt. Eine Warnung kann im Voice-Chat oder durch Senden einer privaten Nachricht an den Spieler ausgegeben werden
+Administratorrechte können nur von Spielern über 14 Jahren genutzt werden
+Der Administrator muss über ein Mikrofon verfügen
+Jeder Administrator kann wegen einer bestimmten Straftat gerügt werden. Nach dem dritten Verweis werden alle Privilegien entzogen
+Administratoren ist Folgendes untersagt:<p><a style="color: var(--custom-text-color)" <br/> - Von den Hauptregeln des Projekts abweichen<br/> - Offensichtliche Verstöße von Spielern ignorieren<br/> - Spieler aufgrund persönlicher Abneigung ignorieren <br/> - Spieler ohne Beweise bestrafen<br/> - Spielern drohen, zu ihrem eigenen Vorteil eine unangemessene Sperre auszusprechen<br/> - Ihr Konto an Dritte übertragen/verkaufen<br/> - Admin-Befehle verwenden, wenn dies nicht erforderlich ist <br/> – Sich als Projektinhaber ausgeben</span></p></a>

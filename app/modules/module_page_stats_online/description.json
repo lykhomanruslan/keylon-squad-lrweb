@@ -1,0 +1,20 @@
+{
+	"title": "LR Web - Статистика серверов",
+	"info": "Статистика серверов",
+	"author": "NexEnd",
+	"page": "stats",
+	"version": "0.01",
+	"required": {
+		"core": "0.2",
+		"php": "5.4"
+	},
+	"setting": {
+		"status": 1,
+		"type": 1,
+		"available_types": "1",
+		"interface": 1,
+		"data": 1,
+		"css": 1,
+		"translation": 1
+	}
+}

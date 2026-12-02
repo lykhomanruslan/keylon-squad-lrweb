@@ -1,0 +1,54 @@
+{
+	"_Top_donations": {
+		"EN": "TOP Donations",
+		"BR": "TOP Doações",
+		"RU": "Топ донатеров",
+		"CRO": "TOP Donatori",
+		"RS": "TOP Donatori",
+		"BA": "TOP Donatori"
+	},
+	"_Amount": {
+		"EN": "Amount",
+		"BR": "Amount",
+		"RU": "Сумма",
+		"CRO": "Suma",
+		"RS": "Suma",
+		"BA": "Suma"
+	},
+	"_AllDonations": {
+		"EN": "Total donations",
+		"RU": "Всего донатов",
+		"DE": "Spenden insgesamt",
+		"UA": "Усього донатів"
+	},
+	"_SupProject": {
+		"EN": "Support the project",
+		"RU": "Поддержать проект",
+		"DE": "Unterstützen Sie das Projekt",
+		"UA": "Підтримати проект"
+	},
+	"_HallOfFame": {
+		"EN": "Hall of Fame",
+		"RU": "Доска почёта",
+		"DE": "Ruhmeshalle",
+		"UA": "Дошка пошани"
+	},
+	"_Donated": {
+		"EN": "Donated",
+		"RU": "Пожертвовал",
+		"DE": "Gespendet",
+		"UA": "Пожертвував"
+	},
+	"_Donater": {
+		"EN": "Maecenas",
+		"RU": "Меценат",
+		"DE": "Maecenas",
+		"UA": "Меценат"
+	},
+	"_Hidden": {
+		"EN": "Is hidden",
+		"RU": "Скрыто",
+		"DE": "Ist versteckt",
+		"UA": "Приховано"
+	}
+}
