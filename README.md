@@ -24,3 +24,7 @@ This edition of the KEYLON SQUAD website brings the community's Counter-Strike s
 Built on **Levels Ranks Web 0.2.28** using PHP and a MySQL-compatible database. The LRWeb entry point credits Anastasia Sidak.
 
 The LRWeb source identifies its license as [GNU GPL v3](COPYING).
+
+## Related project
+
+Explore the other portal design in [KEYLON SQUAD · Frontend Demo](https://github.com/lykhomanruslan/keylon-squad-frontend).
